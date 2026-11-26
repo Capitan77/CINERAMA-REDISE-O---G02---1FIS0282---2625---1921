@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101116" />
+  <meta name="description" content="Cinerama: cartelera, próximos estrenos, funciones, asientos y confitería." />
+  <title>Cinerama | Tu próxima historia comienza aquí</title>
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon-180.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-theme="dark">
+  <!-- Intro cinematográfica: se muestra solo durante la carga inicial, no al navegar. -->
+  <div class="cinerama-splash" id="cineramaSplash" role="dialog" aria-label="Bienvenida a Cinerama" aria-modal="true">
+    <div class="cinerama-splash-projector" aria-hidden="true"></div>
+    <div class="cinerama-splash-halo" aria-hidden="true"></div>
+    <div class="cinerama-splash-content">
+      <div class="cinerama-splash-brand" aria-label="Cinerama"><span class="splash-start">CINE</span><span class="splash-end">RAMA</span><span class="splash-shine" aria-hidden="true"></span></div>
+      <div class="cinerama-splash-sub">Tu experiencia comienza aquí</div>
+      <div class="cinerama-splash-line" aria-hidden="true"></div>
+    </div>
+  </div>
+  <div id="app"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js" defer></script>
+  <script>
+    (() => {
+      const splash = document.getElementById('cineramaSplash');
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let done = false;
+      let timer;
+      function finish() {
+        if (done) return;
+        done = true;
+        clearTimeout(timer);
+        splash.classList.add('is-done');
+        splash.setAttribute('aria-hidden', 'true');
+        // La página ya está renderizada detrás del overlay: se muestra de inmediato al finalizar.
+        splash.addEventListener('transitionend', (event) => {
+          if (event.target === splash) splash.remove();
+        }, { once: true });
+        setTimeout(() => splash.remove(), 800);
+      }
+      // Tiempo total y efecto aprobados en la demo independiente.
+      timer = setTimeout(finish, reduced ? 400 : 3250);
+    })();
+  </script>
+</body>
+</html>
