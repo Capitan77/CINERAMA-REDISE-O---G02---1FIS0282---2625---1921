@@ -34,12 +34,12 @@ const DATA = {
  venues:['Cinerama Miraflores','Cinerama Callao','Cinerama Arequipa','Cinerama Trujillo'],
  times:['13:10','15:40','18:20','20:50','22:10'],
  snacks:[
-  {id:'pop',name:'Popcorn clásico',desc:'Popcorn recién preparado con sabor a cine.',price:15.9,img:'popcorn.svg',tag:'Más pedido'},
-  {id:'combo',name:'Combo Cinerama',desc:'Popcorn + gaseosa + hot dog.',price:30.9,img:'combo.svg',tag:'Combo'},
-  {id:'soda',name:'Gaseosa grande',desc:'Bebida fría para acompañar tu función.',price:9.9,img:'soda.svg',tag:'Bebida'},
-  {id:'nachos',name:'Nachos con queso',desc:'Crujientes nachos con queso cremoso.',price:16.9,img:'nachos.svg',tag:'Snack'},
-  {id:'hot',name:'Hot dog especial',desc:'Pan suave, salchicha y salsas.',price:13.9,img:'hotdog.svg',tag:'Snack'},
-  {id:'caramel',name:'Popcorn caramelo',desc:'Popcorn dulce con cobertura de caramelo.',price:17.9,img:'caramel.svg',tag:'Dulce'}
+  {id:'pop',name:'Popcorn clásico',desc:'Popcorn recién preparado con sabor a cine.',price:15.9,img:'popcorn-realista.png',tag:'Más pedido'},
+  {id:'combo',name:'Combo Cinerama',desc:'Popcorn + gaseosa + hot dog.',price:30.9,img:'combo-realista.png',tag:'Combo'},
+  {id:'soda',name:'Gaseosa grande',desc:'Bebida fría para acompañar tu función.',price:9.9,img:'gaseosa-realista.png',tag:'Bebida'},
+  {id:'nachos',name:'Nachos con queso',desc:'Crujientes nachos con queso cremoso.',price:16.9,img:'nachos-realista.png',tag:'Snack'},
+  {id:'hot',name:'Hot dog especial',desc:'Pan suave, salchicha y salsas.',price:13.9,img:'hotdog-realista.png',tag:'Snack'},
+  {id:'caramel',name:'Popcorn caramelo',desc:'Popcorn dulce con cobertura de caramelo.',price:17.9,img:'caramelo-realista.png',tag:'Dulce'}
  ],
  faqs:[
   {q:'¿Cómo compro mis entradas?',a:'Ingresa a Cartelera y selecciona la película que deseas ver. En su ficha podrás consultar la información disponible y elegir la sede, la fecha y el horario de la función.\n\nDespués, pulsa la opción para seleccionar asientos, marca los lugares disponibles y revisa el resumen de tu pedido. Continúa a Pago y confirma los datos para generar tu comprobante. Puedes encontrarlo posteriormente en la sección Mis entradas de tu cuenta.'},
